@@ -24,20 +24,18 @@ flowchart LR
 
 ### Node Details
 
-<details id="api-gateway">
-<summary><b>1. API Gateway</b> (Click to expand)</summary>
-
+### <details><summary>API Gateway</summary>
 * **Role:** Routes incoming REST/GraphQL traffic.
 * **Details:** Handles rate limiting (100 req/min) and SSL termination before forwarding requests.
 </details>
 
-<details id="auth-service">
-<summary><b>2. Auth Service</b> (Click to expand)</summary>
-
+### <details><summary>Auth Service</summary>
 * **Role:** Validates user sessions.
 * **Details:** Verifies JWT signatures and checks RBAC permissions against Redis cache.
 </details>
 
+
+**Doesn't work**
 <details id="user-database">
 <summary><b>3. User Database</b> (Click to expand)</summary>
 
