@@ -50,14 +50,22 @@ It is a long established fact that a reader will be distracted by the readable c
 
 ### Node Details
 
-### <details><summary>API Gateway</summary>
+### API Gateway
+<details>
+<summary><b>3. User Database</b> (Click to expand)</summary>
+
+* **Role:** Primary persistent storage.
+* **Details:** PostgreSQL 16 cluster storing user profiles, hashed credentials, and audit logs.
+
+</details>
 * **Role:** Routes incoming REST/GraphQL traffic.
 * **Details:** Handles rate limiting (100 req/min) and SSL termination before forwarding requests.
 </details>
 
-### <details><summary>Auth Service</summary>
-* **Role:** Validates user sessions.
-* **Details:** Verifies JWT signatures and checks RBAC permissions against Redis cache.
+### <details><summary>Auth Service</summary> 
+
+Validates user sessions. Verifies JWT signatures and checks RBAC permissions against Redis cache.
+
 </details>
 
 
